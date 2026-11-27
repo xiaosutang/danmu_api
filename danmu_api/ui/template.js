@@ -4,6 +4,7 @@ import { componentsCssContent } from "./css/components.css.js";
 import { formsCssContent } from "./css/forms.css.js";
 import { responsiveCssContent } from "./css/responsive.css.js";
 import { themesCssContent } from "./css/themes.css.js";
+import { customCssContent } from "./css/custom.css.js";
 import { iconJsContent, iconsSpriteContent, renderIcon } from "./js/icons.js";
 import { mainJsContent } from "./js/main.js";
 import { previewJsContent } from "./js/preview.js";
@@ -54,6 +55,7 @@ export const HTML_TEMPLATE = /* html */ `
     <style>${formsCssContent}</style>
     <style>${responsiveCssContent}</style>
     <style>${themesCssContent}</style>
+    <style>${customCssContent}</style>
     
 </head>
 <body data-theme="globals.uiTheme">
