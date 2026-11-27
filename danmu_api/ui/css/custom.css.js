@@ -8,7 +8,7 @@ export const customCssContent = /* css */ `
     --cute-display-font: "ZCOOL KuaiLe", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
     --cute-ink: #2b2033;
     --cute-ink-soft: rgba(43, 32, 51, 0.18);
-    --cute-pop: #ffd93d;
+    --cute-pop: #ffe066;
     --cute-cyan: #4dd8ff;
     --cute-lilac: #c9a7ff;
 
